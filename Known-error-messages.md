@@ -1,4 +1,4 @@
-# Explanation of some known error messages reported by binaries running in sub-processes.
+This page enlists some known error messages reported by binaries running in sub-processes.
 
 ## error during connect: This error may indicate that the docker daemon is not running.
 
